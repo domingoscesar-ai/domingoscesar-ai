@@ -119,8 +119,10 @@ class Developer:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=domingoscesar-ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=domingoscesar-ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="Top languages"/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/domingoscesar-ai/domingoscesar-ai/main/profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="GitHub stats"/>
+  <img src="https://raw.githubusercontent.com/domingoscesar-ai/domingoscesar-ai/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" alt="Top languages"/>
+</div>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=domingoscesar-ai&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
