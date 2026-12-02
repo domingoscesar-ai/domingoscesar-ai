@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20YOUR_NAME&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20DOMINGOSTAVARAECESAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
-<img src="https://github.com/YOUR_USERNAME.png?size=160" width="160" alt="Profile picture"/>
+<img src="https://github.com/domingoscesar-ai.png?size=160" width="160" alt="Profile picture"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2575FF&center=true&vCenter=true&width=640&lines=Building+robust+backends+with+Python+%26+Django;Crafting+interfaces+with+React+%2B+TypeScript;Learning+Machine+Learning+%26+Deep+Learning;Building+an+e-learning+platform+for+Umbundu+%F0%9F%87%A6%F0%9F%87%B4" alt="Typing animation"/>
