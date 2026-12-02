@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20DOMINGOS%CÉSAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20DOMINGOS%20CESAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <img src="https://github.com/domingoscesar-ai.png?size=160" width="160" alt="Profile picture"/>
 
