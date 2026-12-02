@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20DOMINGOSTAVARAECESAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=220&section=header&text=Hi%2C%20I'm%20DOMINGOS CÉSAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20Frontend%20Explorer%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <img src="https://github.com/domingoscesar-ai.png?size=160" width="160" alt="Profile picture"/>
 
@@ -92,9 +92,9 @@ class Developer:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏋️ Gym Management System</h3>
+      <h3>🏋️ School Management System</h3>
       <p><b>School project</b></p>
-      <p>A gym management application developed for <b>Leonor Carrinho</b>.</p>
+      <p>A school management application developed for <b>Leonor Carrinho</b>.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🔬 Next up</h3>
@@ -119,10 +119,10 @@ class Developer:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=domingoscesar-ai&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=domingoscesar-ai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="170" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=domingoscesar-ai&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
 </div>
 
@@ -139,12 +139,7 @@ I'm open to **job opportunities**, **collaborations** and **learning from other 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
-## 📫 Contacto
-
-Vamos conversar! Estou aberto a oportunidades, colaborações e a aprender com outros developers.
-
----
 
 <div align="center">
-⭐ Obrigado por visitares o meu perfil!
+⭐ Thanks for visiting my profile!
 </div>
